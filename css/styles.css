@@ -1,0 +1,121 @@
+/* Modern enhancements for Cuckoo Holidays */
+:root{
+  --bg: #000;
+  --muted: #9CA3AF;
+  --primary: #fc0b05;
+  --accent: #ff5a4d;
+  --glass: rgba(255,255,255,0.04);
+}
+
+/* Accessibility: skip link */
+.skip-link{
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.skip-link:focus{
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 0.75rem;
+  background: rgba(0,0,0,0.85);
+  color: #fff;
+  border-radius: 6px;
+  z-index: 60;
+}
+
+/* Navbar scroll state */
+#navbar.nav-scrolled{
+  box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+  transform: translateY(0);
+  background: linear-gradient(180deg, rgba(10,10,10,0.9), rgba(0,0,0,0.85));
+}
+
+/* Mobile menu overlay */
+#mobile-menu{
+  display: none; /* toggled by JS */
+}
+#mobile-menu.open{
+  display: block;
+}
+.mobile-menu-panel{
+  width: min(420px, 86%);
+  height: 100vh;
+  background: linear-gradient(180deg, rgba(12,12,13,0.98), rgba(7,7,7,0.98));
+  padding: 1.5rem;
+}
+.mobile-menu-close{
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  font-size: 1.25rem;
+}
+.mobile-menu-links a{
+  display: block;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+  color: #e5e7eb;
+  font-weight:600;
+}
+.mobile-menu-cta{
+  display:block;
+  margin-top:1.25rem;
+}
+
+/* Back to top */
+#back-to-top{
+  position: fixed;
+  right: 1rem;
+  bottom: 1.25rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: linear-gradient(135deg,var(--primary),var(--accent));
+  color: white;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 30px rgba(252,11,5,0.18);
+  z-index: 60;
+  border: none;
+}
+#back-to-top.show{
+  display:flex;
+}
+
+/* Buttons */
+.btn-primary{
+  background: linear-gradient(90deg,var(--primary),var(--accent));
+  color: white;
+  padding: 0.7rem 1.25rem;
+  border-radius: 999px;
+  display: inline-flex;
+  gap:0.5rem;
+  align-items:center;
+  font-weight:700;
+  box-shadow: 0 10px 30px rgba(252,11,5,0.18);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.btn-primary:hover{ transform: translateY(-4px); }
+
+/* Form inputs focus */
+input[type="text"], input[type="date"], textarea{
+  transition: box-shadow 150ms ease, transform 150ms ease;
+}
+input:focus, textarea:focus{
+  box-shadow: 0 6px 20px rgba(252,11,5,0.12);
+  transform: translateY(-2px);
+}
+
+/* Slight fade-in utility for non-AOS clients */
+.fade-in{ opacity: 0; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease; }
+.fade-in.visible{ opacity:1; transform: translateY(0); }
+
+/* Small devices tweaks */
+@media (max-width: 640px){
+  .text-5xl{ font-size: 2.25rem; }
+}

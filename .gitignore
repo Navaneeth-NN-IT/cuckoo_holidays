@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+dist_production/
+build/
+
+# Environment and config files with secrets
+backend/db_config.php
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+backend/logs/
+
+# Backups (may contain sensitive data)
+backend/backups/
+backups/
+*.sql
+*.sql.gz
+
+# Uploads (user generated content)
+uploads/
+backend/public/uploads/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test-results/
+playwright-report/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Backend backup folder
+backend/backend_backup/
+
+# Build scripts output
+create_github_copy.ps1

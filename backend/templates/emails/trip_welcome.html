@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="dark">
+    <meta name="supported-color-schemes" content="dark">
+    <title>Welcome to Your Trip - Cuckoo Holidays</title>
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+        
+        :root {
+            color-scheme: dark;
+            supported-color-schemes: dark;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #e8e8e8;
+            background-color: #0a0a0f;
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        
+        .email-wrapper {
+            width: 100%;
+            background-color: #0a0a0f;
+            padding: 40px 20px;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #141419 0%, #1a1a22 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a22 0%, #0f0f14 100%);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 1px solid rgba(252, 11, 5, 0.3);
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #fc0b05, transparent);
+        }
+        
+        .logo-container {
+            background: #ffffff;
+            padding: 12px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        
+        .logo-container img {
+            max-height: 50px;
+            display: block;
+        }
+        
+        .header-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 28px;
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+        
+        .header-subtitle {
+            color: #888;
+            font-size: 14px;
+            margin-top: 8px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .content {
+            padding: 45px 40px;
+        }
+        
+        .greeting {
+            font-size: 17px;
+            color: #d0d0d0;
+            margin-bottom: 25px;
+        }
+        
+        .greeting strong {
+            color: #fc0b05;
+            font-weight: 600;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: #fc0b05;
+        }
+        
+        .message-text {
+            color: #b8b8b8;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        .trip-card {
+            background: linear-gradient(135deg, #1e1e26 0%, #252530 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 1px solid rgba(255,255,255,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .trip-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #fc0b05 0%, #ff4444 100%);
+        }
+        
+        .trip-card-header {
+            font-size: 13px;
+            color: #fc0b05;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        
+        .trip-detail {
+            display: table;
+            width: 100%;
+            margin-bottom: 12px;
+        }
+        
+        .trip-detail-label {
+            display: table-cell;
+            width: 120px;
+            color: #888;
+            font-size: 13px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            vertical-align: top;
+            padding: 5px 0;
+        }
+        
+        .trip-detail-value {
+            display: table-cell;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 500;
+            vertical-align: top;
+            padding: 5px 0;
+        }
+        
+        .trip-code {
+            display: inline-block;
+            background: rgba(252, 11, 5, 0.15);
+            color: #fc0b05;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .cta-section {
+            text-align: center;
+            margin: 35px 0 25px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #fc0b05 0%, #d00a05 100%);
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 8px 25px rgba(252, 11, 5, 0.35);
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            box-shadow: 0 12px 35px rgba(252, 11, 5, 0.45);
+            transform: translateY(-2px);
+        }
+        
+        .info-note {
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            padding: 18px 20px;
+            margin-top: 25px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .info-note p {
+            color: #888;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+        
+        .signature {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        
+        .signature p {
+            color: #666;
+            font-size: 14px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .signature strong {
+            color: #b8b8b8;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #0a0a0f 0%, #0f0f14 100%);
+            padding: 30px 40px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .footer-logo {
+            margin-bottom: 15px;
+        }
+        
+        .footer-text {
+            color: #555;
+            font-size: 12px;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        .footer-links {
+            margin: 15px 0;
+        }
+        
+        .footer-link {
+            color: #888;
+            text-decoration: none;
+            font-size: 12px;
+            margin: 0 10px;
+        }
+        
+        .footer-link:hover {
+            color: #fc0b05;
+        }
+        
+        .social-icons {
+            margin: 20px 0 15px;
+        }
+        
+        .social-icon {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            margin: 0 6px;
+            line-height: 36px;
+            text-align: center;
+            text-decoration: none;
+            color: #888;
+            font-size: 14px;
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            margin: 25px 0;
+        }
+        
+        @media only screen and (max-width: 600px) {
+            .email-wrapper {
+                padding: 20px 10px;
+            }
+            .content {
+                padding: 30px 25px;
+            }
+            .header {
+                padding: 30px 20px;
+            }
+            .header-title {
+                font-size: 24px;
+            }
+            .section-title {
+                font-size: 20px;
+            }
+            .trip-card {
+                padding: 20px;
+            }
+            .cta-button {
+                padding: 14px 30px;
+                font-size: 13px;
+            }
+            .footer {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="email-container">
+            <!-- Header -->
+            <div class="header">
+                <div class="logo-container">
+                    <img src="{{logo_src}}" alt="Cuckoo Holidays">
+                </div>
+                <h1 class="header-title">Welcome Aboard!</h1>
+                <p class="header-subtitle">Your Adventure Awaits</p>
+            </div>
+            
+            <!-- Content -->
+            <div class="content">
+                <p class="greeting">Hello <strong>{{user_name}}</strong>,</p>
+                
+                <h2 class="section-title">You're Going on an Adventure!</h2>
+                
+                <p class="message-text">
+                    We are thrilled to confirm that you have successfully joined the trip 
+                    <strong style="color: #ffffff;">{{trip_title}}</strong>. Get ready for an 
+                    unforgettable experience filled with exploration, beautiful destinations, 
+                    and memories that will last a lifetime.
+                </p>
+                
+                <!-- Trip Details Card -->
+                <div class="trip-card">
+                    <div class="trip-card-header">✈ Trip Details</div>
+                    
+                    <div class="trip-detail">
+                        <span class="trip-detail-label">Destination</span>
+                        <span class="trip-detail-value">{{trip_title}}</span>
+                    </div>
+                    
+                    <div class="trip-detail">
+                        <span class="trip-detail-label">Travel Dates</span>
+                        <span class="trip-detail-value">{{trip_start_date}} — {{trip_end_date}}</span>
+                    </div>
+                    
+                    <div class="trip-detail">
+                        <span class="trip-detail-label">Trip Code</span>
+                        <span class="trip-detail-value"><span class="trip-code">{{trip_code}}</span></span>
+                    </div>
+                </div>
+                
+                <div class="info-note">
+                    <p>💡 Access your dashboard to view the full itinerary, manage payments, and connect with fellow travelers.</p>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="cta-section">
+                    <a href="{{dashboard_link}}" class="cta-button">View My Dashboard</a>
+                </div>
+                
+                <!-- Signature -->
+                <div class="signature">
+                    <p>Best regards,<br><strong>The Cuckoo Holidays Team</strong></p>
+                </div>
+            </div>
+            
+            <!-- Footer -->
+            <div class="footer">
+                <div class="social-icons">
+                    <a href="https://instagram.com/cuckooholidays" class="social-icon" title="Instagram">📷</a>
+                    <a href="https://facebook.com/cuckooholidays" class="social-icon" title="Facebook">👍</a>
+                    <a href="https://wa.me/919876543210" class="social-icon" title="WhatsApp">💬</a>
+                </div>
+                <p class="footer-text">
+                    © {{year}} Cuckoo Holidays. All rights reserved.<br>
+                    Creating unforgettable travel experiences.
+                </p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <span style="color: #333;">|</span>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <span style="color: #333;">|</span>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,573 @@
+📄 requirements.txt — Cuckoo Holidays
+1. Project Overview
+
+Cuckoo Holidays requires a custom-built travel website and internal trip management system with the following characteristics:
+
+All trip bookings are handled offline
+
+The website and system are used for post-booking digital management
+
+Trip data, costs, vehicles, food planning, and media are centrally managed
+
+Customers (leaders & members) can log in and view trip-related information
+
+Admin can track expenses, profit, distance, fuel usage, vehicle performance, and completed trip history
+
+The public website showcases packages, completed trips, gallery, and testimonials
+
+The system focuses on:
+
+Operational efficiency
+
+Transparency for customers
+
+Strong brand credibility through completed-trip showcases
+
+2. User Roles & Access Control
+A. Admin (Super User)
+
+Full control over the platform
+
+Manages:
+
+Packages
+
+Trips
+
+Users
+
+Vehicles & drivers
+
+Expenses & payments
+
+Completed trips
+
+Reviews & gallery
+
+Reports & analytics
+
+B. Team Leader (Per Trip Role)
+
+Primary customer for a specific trip
+
+Role is trip-specific, not global
+
+Can be leader in one trip and member in another trip
+
+Can view:
+
+Full trip details
+
+Group members
+
+Member-wise payment status
+
+Day-wise food summary
+
+C. Trip Members
+
+Friends or family travelling under a trip
+
+Role applies only to the trip they are part of
+
+Can:
+
+View shared trip details
+
+Update their own food preference per day
+
+View payment status and trip gallery
+
+3. Authentication & Account System
+A. Login System
+
+Secure login using username/email and password
+
+Session-based authentication
+
+Role-based page access:
+
+Admin
+
+User (role resolved per trip)
+
+B. Account Creation Flow
+Team Leader
+
+Account created by admin or via self-registration
+
+Assigned to a trip using a unique Trip Code
+
+Trip Members
+
+Create account using:
+
+Trip Code / Leader ID
+
+Automatically linked to the correct trip
+
+No duplicate accounts for the same person
+
+C. Key Controls
+
+Prevent duplicate users in the same trip
+
+One leader per trip
+
+Users can participate in multiple trips
+
+4. User Dashboard (Team Leader & Members)
+A. Trip Overview
+
+Trip name & Trip Code
+
+Destination(s)
+
+Travel dates
+
+Duration (days / nights)
+
+Trip status:
+
+Upcoming
+
+Ongoing
+
+Completed
+
+B. Trip Details
+
+Day-wise itinerary
+
+Places visited
+
+Activities included
+
+Accommodation details
+
+Transport details:
+
+Vehicle assigned
+
+Driver details
+
+Pickup & drop points
+
+Emergency contact details
+
+C. Financial Summary (Read-only)
+
+Total trip cost
+
+Amount paid
+
+Balance amount
+
+Inclusions & exclusions
+
+D. Food Planning (Important)
+
+Each member can update food preference per day
+
+Veg / Non-Veg / Jain / Eggetarian
+
+Leader can view day-wise food summary for the group
+
+Admin can set a cutoff time after which food editing is disabled
+
+E. Trip Media
+
+Photos and videos uploaded by admin
+
+Visible after or during trip (based on status)
+
+F. Notifications
+
+Trip updates from admin
+
+Schedule or itinerary changes
+
+Payment-related updates
+
+5. Admin Panel (Core System)
+A. Admin Dashboard (Overview)
+
+Total trips
+
+Upcoming / ongoing / completed trips
+
+Monthly revenue
+
+Monthly profit
+
+Total kilometers covered
+
+Fuel consumption overview
+
+Vehicle usage summary
+
+B. Trip Management
+
+Admin can:
+
+Create trips (from package or custom)
+
+Assign team leader
+
+Add / remove members
+
+Update itinerary, places, activities
+
+Manage accommodation & food plan
+
+Change trip status
+
+6. Vehicle & Transport Management (Very Important)
+A. Vehicle Owners
+
+Company-owned vehicles
+
+Vendor / rented vehicles
+
+B. Vehicle Management
+
+Add vehicles with:
+
+Vehicle number
+
+Type
+
+Seating capacity
+
+Fuel type
+
+Track:
+
+Insurance expiry
+
+FC expiry
+
+Permit expiry
+
+Activate / deactivate vehicles
+
+C. Driver Management
+
+Add drivers
+
+Track license details and expiry
+
+Assign drivers to trips
+
+D. Transport Tracking Per Trip
+
+For each trip:
+
+Assigned vehicle
+
+Assigned driver
+
+Start KM & End KM
+
+Auto-calculated total KM
+
+Fuel litres consumed
+
+Fuel price per litre
+
+Auto-calculated mileage
+
+Vendor rent cost (if rented vehicle)
+
+Used for:
+
+Fuel cost validation
+
+Vehicle performance analysis
+
+Profit calculation
+
+7. Expense & Profit Management
+Expense Categories
+
+Hotel cost
+
+Fuel cost
+
+Driver allowance
+
+Food expenses
+
+Entry tickets
+
+Miscellaneous expenses
+
+Vehicle rent (if applicable)
+
+Automatic Calculations
+
+Total expenses
+
+Total amount received
+
+Net profit per trip
+
+Cost per kilometer
+
+Reports & Analytics
+
+Profit per trip
+
+Profit per month
+
+Cost-heavy destinations
+
+Most profitable routes
+
+Best performing vehicles
+
+Fuel efficiency analysis
+
+Vendor vs own vehicle comparison
+
+(Displayed using tables and simple charts)
+
+8. Offline Booking → Online Tracking Workflow
+
+Customer books trip offline
+
+Admin creates trip in system
+
+Team leader is assigned
+
+Trip members join using Trip Code
+
+Admin updates trip details
+
+Members update food preferences
+
+Admin tracks vehicle, fuel, expenses
+
+Trip marked as completed
+
+Trip appears in public gallery
+
+9. Security & Data Protection
+
+Encrypted passwords
+
+Role-based access control
+
+Admin-only financial editing
+
+Read-only access for users (except food preference)
+
+Activity logs:
+
+Who updated what
+
+When it was updated
+
+🌐 PUBLIC WEBSITE PAGES
+10. Home Page
+
+Hero banner with travel visuals
+
+Tagline: “Your Trusted Trip Planner in Coimbatore”
+
+Call-to-action buttons
+
+Featured packages
+
+Featured completed trips
+
+Testimonials
+
+WhatsApp contact CTA
+
+11. About Us Page
+
+Company introduction
+
+Mission & vision
+
+Team experience
+
+Why Cuckoo Holidays is unique
+
+Certifications / licenses (if any)
+
+12. Packages Section
+Domestic Tour Packages
+
+Destinations:
+
+Kerala
+
+Goa
+
+Ooty – Kodaikanal
+
+Andaman
+
+Himachal
+
+Rajasthan
+
+North East India
+
+Each package shows:
+
+Overview
+
+Itinerary summary
+
+Highlights
+
+Starting price
+
+Inclusions & exclusions
+
+International Tour Packages
+
+Destinations:
+
+Singapore
+
+Malaysia
+
+Dubai
+
+Thailand
+
+Bali
+
+Maldives
+
+Europe (custom)
+
+Each package shows:
+
+Overview
+
+Duration
+
+Inclusions
+
+On-request pricing
+
+13. Custom Trip Planner Page
+
+Enquiry form:
+
+Travel dates
+
+Destination
+
+Budget
+
+Number of travellers
+
+Trip type
+
+Contact details
+
+WhatsApp integration
+
+14. Services Page
+
+Domestic & International Packages
+
+Honeymoon Planning
+
+Flight, Hotel & Cab Booking
+
+Group Tours
+
+Corporate Travel Planning
+
+Visa Assistance
+
+Travel Insurance
+
+Customized Itinerary Planning
+
+Vehicle services
+
+15. Completed Trips Page
+
+Thumbnail-based listing
+
+Destination & duration
+
+Package type
+
+Year / month filter
+
+16. Completed Trip Detail Page
+
+Trip banner thumbnail
+
+Destination & dates
+
+Package used
+
+Day-wise itinerary summary
+
+Places visited
+
+Activities
+
+Photo & video gallery
+
+Customer reviews
+
+CTA: “Plan a similar trip”
+
+17. Gallery Page
+
+Photos & videos from completed trips
+
+Filter by destination / year
+
+18. Testimonials Page
+
+Customer reviews
+
+Star ratings
+
+Optional photos
+
+19. Blog / Travel Tips Page (Optional)
+
+Honeymoon destinations
+
+Budget travel guides
+
+Packing checklists
+
+Family trip planning tips
+
+20. Contact Us Page
+
+Office address (Coimbatore)
+
+Phone number
+
+WhatsApp link
+
+Email
+
+Google Maps embed
+
+Enquiry form
+
+21. Footer Section
+
+Quick links
+
+Social media icons
+
+Terms & Conditions
+
+Privacy Policy

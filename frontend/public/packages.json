@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "slug": "honeymoon-delight",
+    "title": "Honeymoon Delight",
+    "type": "Honeymoon",
+    "duration": "6 days",
+    "price_per_head": 15999,
+    "overview": "Romantic getaway with private stays, candlelight dinners and curated experiences.",
+    "inclusions": ["3-star & 4-star stays", "Breakfast & dinner", "Private transfers", "Sightseeing with guide"],
+    "exclusions": ["Flights", "Personal expenses", "Insurance"],
+    "highlights": ["Sunset boat cruise", "Couples spa", "Private beach dinner"],
+    "media": [
+      "https://images.unsplash.com/photo-1507504031006-2b1f9e6a0d7f?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1505765051934-6e6a8f1f2d7c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "year": 2025
+  },
+  {
+    "id": 2,
+    "slug": "family-fun",
+    "title": "Family Fun Package",
+    "type": "Family",
+    "duration": "4 days",
+    "price_per_head": 8999,
+    "overview": "A family-friendly itinerary with attractions and comfortable stays.",
+    "inclusions": ["Hotel stays", "Breakfast", "Local transfers"],
+    "exclusions": ["Lunch & dinner on day 1", "Insurance"],
+    "highlights": ["Theme park visit", "Nature trail walks"],
+    "media": [
+      "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "year": 2025
+  },
+  {
+    "id": 3,
+    "slug": "weekend-getaway",
+    "title": "Weekend Getaway",
+    "type": "Weekend",
+    "duration": "2 days",
+    "price_per_head": 2999,
+    "overview": "Quick escapes to nearby destinations for a refreshing weekend.",
+    "inclusions": ["Hotel stay", "Breakfast"],
+    "exclusions": ["Transport to start point"],
+    "highlights": ["Scenic drives", "Local food tasting"],
+    "media": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "year": 2024
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Coastal Explorer",
+    "destination": "Kanyakumari",
+    "duration": "5 days",
+    "price_per_head": 8999,
+    "seats_left": 6,
+    "package_type": "Weekend Getaway",
+    "date": "2025-12-28",
+    "year": 2025,
+    "thumbnail": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    "itinerary": [
+      {"day":1, "title":"Arrival & Beach Walk","summary":"Arrive and relax on the beach. Evening lighthouse visit."},
+      {"day":2, "title":"Local Sightseeing","summary":"Kanyakumari beach, Vivekananda Rock, local markets."},
+      {"day":3, "title":"Coastal Drive","summary":"Drive along coastal roads with photo stops and seafood lunch."}
+    ],
+    "media": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "reviews": [
+      {"name":"Anita","rating":5,"comment":"Fantastic trip, well organized!"},
+      {"name":"Vikram","rating":4,"comment":"Great value for money."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hilltop Retreat",
+    "destination": "Ooty",
+    "duration": "4 days",
+    "price_per_head": 7499,
+    "seats_left": 12,
+    "package_type": "Family",
+    "date": "2026-01-12",
+    "year": 2026,
+    "thumbnail": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Temple Trail",
+    "destination": "Madurai",
+    "duration": "3 days",
+    "price_per_head": 4999,
+    "seats_left": 20,
+    "package_type": "Cultural",
+    "date": "2026-02-20",
+    "year": 2026,
+    "thumbnail": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80"
+  }
+]

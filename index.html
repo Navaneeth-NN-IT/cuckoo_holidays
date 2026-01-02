@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuckoo Holidays | Trusted Trip Planner in Coimbatore</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cuckoo: {
+                            red: '#fc0b05',
+                            dark: '#0a0a0a',
+                            card: '#121212'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right bottom, rgba(0,0,0,0.8), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities */
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+            color: transparent;
+        }
+        
+        /* Glassmorphism for Navbar */
+        .glass-nav {
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(252, 11, 5, 0.1);
+        }
+
+        /* Hover Effects */
+        .hover-glow:hover {
+            box-shadow: 0 0 20px rgba(252, 11, 5, 0.4);
+        }
+
+        .card-zoom {
+            transition: transform 0.5s ease;
+        }
+        .group:hover .card-zoom {
+            transform: scale(1.05);
+        }
+    </style>
+    <!-- Local enhancements -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-black text-white font-sans antialiased overflow-x-hidden selection:bg-cuckoo-red selection:text-white">
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-dove text-cuckoo-red text-3xl"></i>
+                    <span class="font-serif text-2xl font-bold tracking-wider text-white">CUCKOO <span class="text-cuckoo-red">HOLIDAYS</span></span>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-cuckoo-red transition-colors duration-300 font-medium text-sm uppercase tracking-widest">Home</a>
+                        <a href="#packages" class="hover:text-cuckoo-red transition-colors duration-300 font-medium text-sm uppercase tracking-widest">Packages</a>
+                        <a href="#services" class="hover:text-cuckoo-red transition-colors duration-300 font-medium text-sm uppercase tracking-widest">Services</a>
+                        <a href="#contact" class="hover:text-cuckoo-red transition-colors duration-300 font-medium text-sm uppercase tracking-widest">Contact</a>
+                    </div>
+                </div>
+
+                <div class="hidden md:block">
+                    <a href="#" class="bg-transparent border border-cuckoo-red text-cuckoo-red hover:bg-cuckoo-red hover:text-white px-6 py-2 rounded-full font-semibold transition-all duration-300 hover-glow text-sm">
+                        <i class="fa-solid fa-user-lock mr-2"></i>Manage Trip
+                    </a>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-nav-btn" aria-controls="mobile-menu" aria-expanded="false" class="text-gray-300 hover:text-white focus:outline-none" aria-label="Open mobile menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile menu overlay -->
+    <div id="mobile-menu" class="md:hidden fixed inset-0 z-40">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" aria-hidden="true"></div>
+        <div class="absolute right-0 top-0 h-full mobile-menu-panel">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-dove text-cuckoo-red text-2xl"></i>
+                    <span class="font-serif text-lg font-bold text-white">CUCKOO <span class="text-cuckoo-red">HOLIDAYS</span></span>
+                </div>
+                <button id="mobile-nav-close" class="mobile-menu-close" aria-label="Close mobile menu">✕</button>
+            </div>
+            <nav class="mobile-menu-links">
+                <a href="#home">Home</a>
+                <a href="#packages">Packages</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+                <a class="mobile-menu-cta btn-primary" href="#contact"><i class="fa-solid fa-user-lock"></i>&nbsp; Manage Trip</a>
+            </nav>
+        </div>
+    </div>
+
+    <main id="main-content" role="main">
+
+    <section id="home" class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed bg-no-repeat">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black opacity-90"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <h2 class="text-cuckoo-red font-bold tracking-[0.2em] mb-4 animate-pulse uppercase text-sm md:text-base" data-aos="fade-down">Welcome to Coimbatore's Finest</h2>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-6 leading-tight" data-aos="zoom-in" data-aos-duration="1000">
+                Your Trusted <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cuckoo-red to-red-500">Trip Planner</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-300 mb-10 font-light" data-aos="fade-up" data-aos-delay="200">
+                Crafting unforgettable journeys from Coimbatore to the world. Expert planning, affordable luxury, and 24/7 support.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="400">
+                <a href="#contact" class="bg-cuckoo-red text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-red-700 transition-all duration-300 transform hover:-translate-y-1 shadow-lg shadow-red-900/50">
+                    Plan Your Trip
+                </a>
+                <a href="#packages" class="border border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-black transition-all duration-300">
+                    View Packages
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white hover:text-cuckoo-red transition-colors">
+                <i class="fa-solid fa-chevron-down text-3xl"></i>
+            </a>
+        </div>
+
+    </main>
+
+    <section id="about" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-cuckoo-red font-bold tracking-widest uppercase mb-2">The Cuckoo Advantage</h2>
+                <h3 class="text-4xl font-serif font-bold text-white">Why Choose Us?</h3>
+                <div class="w-24 h-1 bg-cuckoo-red mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-cuckoo-card p-8 rounded-2xl border border-gray-800 hover:border-cuckoo-red transition-all duration-300 group hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gray-900 rounded-full flex items-center justify-center mb-6 group-hover:bg-cuckoo-red transition-colors duration-300">
+                        <i class="fa-solid fa-map-location-dot text-2xl text-cuckoo-red group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Expert Itinerary Planning</h4>
+                    <p class="text-gray-400">Customized travel plans designed by experts who know the routes, hidden gems, and best timings.</p>
+                </div>
+
+                <div class="bg-cuckoo-card p-8 rounded-2xl border border-gray-800 hover:border-cuckoo-red transition-all duration-300 group hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gray-900 rounded-full flex items-center justify-center mb-6 group-hover:bg-cuckoo-red transition-colors duration-300">
+                        <i class="fa-solid fa-wallet text-2xl text-cuckoo-red group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">Affordable Packages</h4>
+                    <p class="text-gray-400">Luxury doesn't always have to be expensive. We offer the best value for your budget without compromising quality.</p>
+                </div>
+
+                <div class="bg-cuckoo-card p-8 rounded-2xl border border-gray-800 hover:border-cuckoo-red transition-all duration-300 group hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-gray-900 rounded-full flex items-center justify-center mb-6 group-hover:bg-cuckoo-red transition-colors duration-300">
+                        <i class="fa-solid fa-headset text-2xl text-cuckoo-red group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">24/7 Live Support</h4>
+                    <p class="text-gray-400">Never feel lost. Our support team is just a call away throughout your entire journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="py-24 bg-zinc-900 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-cuckoo-red opacity-5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16" data-aos="fade-right">
+                <div>
+                    <h2 class="text-cuckoo-red font-bold tracking-widest uppercase mb-2">Explore the World</h2>
+                    <h3 class="text-4xl font-serif font-bold text-white">Popular Trip Categories</h3>
+                </div>
+                <a href="#" class="hidden md:inline-block text-gray-400 hover:text-cuckoo-red transition-colors mt-4 md:mt-0">View All Packages <i class="fa-solid fa-arrow-right ml-2"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Honeymoon" class="absolute inset-0 w-full h-full object-cover card-zoom">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90 transition-opacity duration-300 group-hover:opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="w-10 h-1 bg-cuckoo-red mb-4 transition-all duration-300 group-hover:w-20"></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Honeymoon</h4>
+                        <p class="text-gray-300 text-sm opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Romantic getaways tailored for lovebirds.</p>
+                    </div>
+                </div>
+
+                <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Family Trips" class="absolute inset-0 w-full h-full object-cover card-zoom">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90 transition-opacity duration-300 group-hover:opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="w-10 h-1 bg-cuckoo-red mb-4 transition-all duration-300 group-hover:w-20"></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Family Trips</h4>
+                        <p class="text-gray-300 text-sm opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Fun-filled adventures for all ages.</p>
+                    </div>
+                </div>
+
+                <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="International" class="absolute inset-0 w-full h-full object-cover card-zoom">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90 transition-opacity duration-300 group-hover:opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="w-10 h-1 bg-cuckoo-red mb-4 transition-all duration-300 group-hover:w-20"></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">International</h4>
+                        <p class="text-gray-300 text-sm opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Singapore, Dubai, Bali & beyond.</p>
+                    </div>
+                </div>
+
+                <div class="group relative h-96 rounded-2xl overflow-hidden cursor-pointer" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Weekend Getaways" class="absolute inset-0 w-full h-full object-cover card-zoom">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90 transition-opacity duration-300 group-hover:opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 w-full">
+                        <div class="w-10 h-1 bg-cuckoo-red mb-4 transition-all duration-300 group-hover:w-20"></div>
+                        <h4 class="text-2xl font-bold text-white mb-2">Weekend Getaways</h4>
+                        <p class="text-gray-300 text-sm opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Quick escapes to recharge your soul.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-cuckoo-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="text-4xl font-bold font-serif mb-2">500+</h4>
+                    <p class="text-sm uppercase tracking-wider opacity-80">Happy Travelers</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-4xl font-bold font-serif mb-2">50+</h4>
+                    <p class="text-sm uppercase tracking-wider opacity-80">Destinations</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="text-4xl font-bold font-serif mb-2">200+</h4>
+                    <p class="text-sm uppercase tracking-wider opacity-80">Custom Trips</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <h4 class="text-4xl font-bold font-serif mb-2">24/7</h4>
+                    <p class="text-sm uppercase tracking-wider opacity-80">Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <i class="fa-solid fa-quote-left text-4xl text-cuckoo-red mb-6 opacity-50"></i>
+                <h3 class="text-3xl md:text-5xl font-serif font-bold text-white mb-8">What Our Clients Say</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-cuckoo-card p-10 rounded-tl-3xl rounded-br-3xl border-l-4 border-cuckoo-red" data-aos="fade-right">
+                    <p class="text-gray-300 italic mb-6">"The best trip planner in Coimbatore! We booked our honeymoon to Bali, and every detail was taken care of. The 24/7 support was a lifesaver."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-700 rounded-full mr-4 overflow-hidden">
+                             <img src="https://ui-avatars.com/api/?name=Arun+Kumar&background=fc0b05&color=fff" alt="User">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-white">Arun Kumar</h5>
+                            <div class="text-cuckoo-red text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cuckoo-card p-10 rounded-tr-3xl rounded-bl-3xl border-r-4 border-cuckoo-red" data-aos="fade-left">
+                    <p class="text-gray-300 italic mb-6">"Excellent service for our family trip to Kerala. The driver was professional, and the hotels were exactly as promised. Highly recommended!"</p>
+                    <div class="flex items-center justify-end text-right">
+                        <div>
+                            <h5 class="font-bold text-white">Priya Ramesh</h5>
+                            <div class="text-cuckoo-red text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="w-12 h-12 bg-gray-700 rounded-full ml-4 overflow-hidden">
+                             <img src="https://ui-avatars.com/api/?name=Priya+Ramesh&background=fc0b05&color=fff" alt="User">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-zinc-900 relative">
+        <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold text-white mb-6">Ready for your next adventure?</h2>
+            <p class="text-gray-400 mb-10 text-lg">Send us your requirements and get a free customized itinerary within 24 hours.</p>
+            
+            <form class="bg-black p-8 rounded-2xl border border-gray-800 shadow-2xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <input type="text" placeholder="Your Name" class="bg-zinc-900 text-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-cuckoo-red border border-gray-800">
+                    <input type="text" placeholder="Phone Number" class="bg-zinc-900 text-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-cuckoo-red border border-gray-800">
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <input type="text" placeholder="Destination" class="bg-zinc-900 text-white p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-cuckoo-red border border-gray-800">
+                    <input type="date" class="bg-zinc-900 text-gray-400 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-cuckoo-red border border-gray-800">
+                </div>
+                <button class="w-full bg-cuckoo-red text-white font-bold py-4 rounded-lg hover:bg-red-700 transition-all duration-300 transform hover:scale-[1.01]">
+                    Get My Free Quote
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-gray-900 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-dove text-cuckoo-red text-2xl"></i>
+                        <span class="font-serif text-xl font-bold text-white">CUCKOO <span class="text-cuckoo-red">HOLIDAYS</span></span>
+                    </div>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Your trusted partner for domestic and international tours. We make memories that last a lifetime.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-gray-400 hover:bg-cuckoo-red hover:text-white transition-all"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-gray-400 hover:bg-cuckoo-red hover:text-white transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-gray-400 hover:bg-cuckoo-red hover:text-white transition-all"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li><a href="#home" class="hover:text-cuckoo-red transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-cuckoo-red transition-colors">About Us</a></li>
+                        <li><a href="#packages" class="hover:text-cuckoo-red transition-colors">Tour Packages</a></li>
+                        <li><a href="#contact" class="hover:text-cuckoo-red transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-cuckoo-red transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-wider mb-6">Contact Us</h4>
+                    <ul class="space-y-4 text-gray-500 text-sm">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot mt-1 mr-3 text-cuckoo-red"></i>
+                            <span>14, Mariyamman Kovil Street,<br>Nanjundapuram, Coimbatore - 36</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone mr-3 text-cuckoo-red"></i>
+                            <span>+91 63835 96202</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope mr-3 text-cuckoo-red"></i>
+                            <span>nnnavaneeth171@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-900 pt-8 text-center">
+                <p class="text-gray-600 text-xs">&copy; 2025 Cuckoo Holidays. All rights reserved. <br> Designed by Navaneeth NN.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top"> 
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 5v14" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 12l7-7 7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>

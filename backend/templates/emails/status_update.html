@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="dark">
+    <meta name="supported-color-schemes" content="dark">
+    <title>Trip Status Update - Cuckoo Holidays</title>
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+        
+        :root {
+            color-scheme: dark;
+            supported-color-schemes: dark;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: #e8e8e8;
+            background-color: #0a0a0f;
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        
+        .email-wrapper {
+            width: 100%;
+            background-color: #0a0a0f;
+            padding: 40px 20px;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #141419 0%, #1a1a22 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a22 0%, #0f0f14 100%);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 1px solid rgba(252, 11, 5, 0.3);
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #fc0b05, transparent);
+        }
+        
+        .logo-container {
+            background: #ffffff;
+            padding: 12px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        
+        .logo-container img {
+            max-height: 50px;
+            display: block;
+        }
+        
+        .header-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+        
+        .header-subtitle {
+            color: #888;
+            font-size: 14px;
+            margin-top: 8px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .content {
+            padding: 45px 40px;
+        }
+        
+        .greeting {
+            font-size: 17px;
+            color: #d0d0d0;
+            margin-bottom: 25px;
+        }
+        
+        .greeting strong {
+            color: #fc0b05;
+            font-weight: 600;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: #fc0b05;
+        }
+        
+        .message-text {
+            color: #b8b8b8;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        
+        /* Status Badges */
+        .status-badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+        
+        .status-scheduled {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.2) 0%, rgba(52, 152, 219, 0.1) 100%);
+            color: #5dade2;
+            border: 1px solid rgba(52, 152, 219, 0.3);
+        }
+        
+        .status-ongoing {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.2) 0%, rgba(46, 204, 113, 0.1) 100%);
+            color: #58d68d;
+            border: 1px solid rgba(46, 204, 113, 0.3);
+        }
+        
+        .status-completed {
+            background: linear-gradient(135deg, rgba(155, 89, 182, 0.2) 0%, rgba(155, 89, 182, 0.1) 100%);
+            color: #bb8fce;
+            border: 1px solid rgba(155, 89, 182, 0.3);
+        }
+        
+        .status-cancelled {
+            background: linear-gradient(135deg, rgba(231, 76, 60, 0.2) 0%, rgba(231, 76, 60, 0.1) 100%);
+            color: #ec7063;
+            border: 1px solid rgba(231, 76, 60, 0.3);
+        }
+        
+        .trip-card {
+            background: linear-gradient(135deg, #1e1e26 0%, #252530 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 1px solid rgba(255,255,255,0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .trip-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #fc0b05 0%, #ff4444 100%);
+        }
+        
+        .trip-card-header {
+            font-size: 13px;
+            color: #fc0b05;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        
+        .trip-detail {
+            display: table;
+            width: 100%;
+            margin-bottom: 12px;
+        }
+        
+        .trip-detail-label {
+            display: table-cell;
+            width: 120px;
+            color: #888;
+            font-size: 13px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            vertical-align: top;
+            padding: 5px 0;
+        }
+        
+        .trip-detail-value {
+            display: table-cell;
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 500;
+            vertical-align: top;
+            padding: 5px 0;
+        }
+        
+        /* Itinerary Styles */
+        .itinerary-section {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        
+        .itinerary-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 20px;
+            color: #ffffff;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .itinerary-title span {
+            margin-right: 10px;
+        }
+        
+        .itinerary-item {
+            display: table;
+            width: 100%;
+            background: rgba(255,255,255,0.02);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            overflow: hidden;
+        }
+        
+        .itinerary-day {
+            display: table-cell;
+            width: 80px;
+            background: rgba(252, 11, 5, 0.1);
+            padding: 15px 12px;
+            text-align: center;
+            vertical-align: middle;
+            border-right: 2px solid #fc0b05;
+        }
+        
+        .itinerary-day-number {
+            font-size: 12px;
+            color: #fc0b05;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+        
+        .itinerary-place {
+            display: table-cell;
+            padding: 15px 20px;
+            vertical-align: middle;
+            color: #e0e0e0;
+            font-size: 14px;
+        }
+        
+        .signature {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+        
+        .signature p {
+            color: #666;
+            font-size: 14px;
+            margin: 0;
+            line-height: 1.6;
+        }
+        
+        .signature strong {
+            color: #b8b8b8;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #0a0a0f 0%, #0f0f14 100%);
+            padding: 30px 40px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .footer-text {
+            color: #555;
+            font-size: 12px;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        .footer-links {
+            margin: 15px 0;
+        }
+        
+        .footer-link {
+            color: #888;
+            text-decoration: none;
+            font-size: 12px;
+            margin: 0 10px;
+        }
+        
+        .footer-link:hover {
+            color: #fc0b05;
+        }
+        
+        .social-icons {
+            margin: 20px 0 15px;
+        }
+        
+        .social-icon {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            margin: 0 6px;
+            line-height: 36px;
+            text-align: center;
+            text-decoration: none;
+            color: #888;
+            font-size: 14px;
+        }
+        
+        .help-box {
+            background: rgba(252, 11, 5, 0.08);
+            border: 1px solid rgba(252, 11, 5, 0.2);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 25px;
+            text-align: center;
+        }
+        
+        .help-box p {
+            color: #b8b8b8;
+            font-size: 14px;
+            margin: 0 0 12px 0;
+        }
+        
+        .help-link {
+            color: #fc0b05;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        @media only screen and (max-width: 600px) {
+            .email-wrapper {
+                padding: 20px 10px;
+            }
+            .content {
+                padding: 30px 25px;
+            }
+            .header {
+                padding: 30px 20px;
+            }
+            .header-title {
+                font-size: 20px;
+            }
+            .section-title {
+                font-size: 20px;
+            }
+            .trip-card {
+                padding: 20px;
+            }
+            .footer {
+                padding: 25px 20px;
+            }
+            .itinerary-day {
+                width: 60px;
+                padding: 12px 8px;
+            }
+            .itinerary-place {
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="email-container">
+            <!-- Header -->
+            <div class="header">
+                <div class="logo-container">
+                    <img src="{{logo_src}}" alt="Cuckoo Holidays">
+                </div>
+                <h1 class="header-title">{{trip_title}}</h1>
+                <p class="header-subtitle">Trip Status Update</p>
+            </div>
+            
+            <!-- Content -->
+            <div class="content">
+                <p class="greeting">Hello <strong>{{user_name}}</strong>,</p>
+                
+                <h2 class="section-title">{{message_title}}</h2>
+                
+                <p class="message-text">{{message_body}}</p>
+                
+                <!-- Trip Dates Card -->
+                <div class="trip-card">
+                    <div class="trip-card-header">📅 Trip Schedule</div>
+                    
+                    <div class="trip-detail">
+                        <span class="trip-detail-label">Start Date</span>
+                        <span class="trip-detail-value">{{trip_start_date}}</span>
+                    </div>
+                    
+                    <div class="trip-detail">
+                        <span class="trip-detail-label">End Date</span>
+                        <span class="trip-detail-value">{{trip_end_date}}</span>
+                    </div>
+                </div>
+                
+                <!-- Itinerary Section (Dynamic) -->
+                {{itinerary_section}}
+                
+                <!-- Help Box -->
+                <div class="help-box">
+                    <p>Have questions about your trip?</p>
+                    <a href="mailto:support@cuckooholidays.in" class="help-link">Contact Our Support Team →</a>
+                </div>
+                
+                <!-- Signature -->
+                <div class="signature">
+                    <p>Best regards,<br><strong>The Cuckoo Holidays Team</strong></p>
+                </div>
+            </div>
+            
+            <!-- Footer -->
+            <div class="footer">
+                <div class="social-icons">
+                    <a href="https://instagram.com/cuckooholidays" class="social-icon" title="Instagram">📷</a>
+                    <a href="https://facebook.com/cuckooholidays" class="social-icon" title="Facebook">👍</a>
+                    <a href="https://wa.me/919876543210" class="social-icon" title="WhatsApp">💬</a>
+                </div>
+                <p class="footer-text">
+                    © {{year}} Cuckoo Holidays. All rights reserved.<br>
+                    Creating unforgettable travel experiences.
+                </p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <span style="color: #333;">|</span>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <span style="color: #333;">|</span>
+                    <a href="#" class="footer-link">Unsubscribe</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
